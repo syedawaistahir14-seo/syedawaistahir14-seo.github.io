@@ -56,6 +56,17 @@ header.scrolled{box-shadow:0 4px 18px rgba(15,42,67,.13)}
 .hero-card li{padding:9px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px}
 .hero-card li:last-child{border-bottom:0}
 .hero-card li b{color:var(--orange-dark);text-align:right}
+.logo svg{background:#e9eff5;border-radius:10px;padding:5px}
+.nav-phone{display:flex;align-items:center;gap:7px;font-weight:700;color:var(--navy);font-size:15.5px}
+.nav-phone:hover{color:var(--orange-dark)}
+.hero{overflow:hidden}
+.hero-badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.38);color:#fff;font-size:13px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:22px}
+.hero-badge .dot{width:8px;height:8px;border-radius:50%;background:#ffb37a;box-shadow:0 0 0 4px rgba(255,179,122,.25)}
+.hero h1 em{background:linear-gradient(transparent 64%,rgba(255,179,122,.4) 64%)}
+.hero-card{position:relative;overflow:hidden}
+.hero-card::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--orange),#ffb37a)}
+.hero-wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:54px;display:block;z-index:1}
+.hero .container{z-index:2}
 section{padding:74px 0}
 .section-head{text-align:center;max-width:660px;margin:0 auto 44px}
 .section-head .kicker{color:var(--orange-dark);font-weight:700;text-transform:uppercase;letter-spacing:1.5px;font-size:13px;margin-bottom:8px}
@@ -145,6 +156,7 @@ footer a:hover{color:#fff}
   .nav-links.open{display:flex}
   .menu-btn{display:block}
   .nav-cta .btn{display:none}
+  .nav-phone{display:none}
 }
 @media(max-width:560px){.services-grid,.team-grid,.tips-grid,.steps-grid,.gallery{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}}
 </style>
@@ -173,6 +185,7 @@ footer a:hover{color:#fff}
       <a href="#contact">Contact</a>
     </nav>
     <div class="nav-cta">
+      <a class="nav-phone" href="tel:+15550193344"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(555) 019-3344</a>
       <a class="btn btn-primary" href="#quote">Get a Free Quote</a>
       <button class="menu-btn" id="menuBtn" aria-label="Open menu">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0f2a43" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -185,6 +198,7 @@ footer a:hover{color:#fff}
 <div class="hero">
   <div class="container hero-grid">
     <div>
+      <div class="hero-badge"><span class="dot"></span>24/7 Emergency Service — Dallas–Fort Worth</div>
       <h1>Fast, Honest AC &amp; Heating Service in <em>Dallas</em></h1>
       <p>Same-day repairs, upfront flat-rate pricing and licensed technicians who explain every option before any work begins. When your comfort is on the line, ComfortPro answers — day or night.</p>
       <div class="hero-actions">
@@ -208,6 +222,7 @@ footer a:hover{color:#fff}
       </ul>
     </div>
   </div>
+  <svg class="hero-wave" viewBox="0 0 1440 54" preserveAspectRatio="none" aria-hidden="true"><path d="M0,32 C240,54 480,8 720,20 C960,32 1200,50 1440,26 L1440,54 L0,54 Z" fill="#f3f6f9"/></svg>
 </div>
 
 <!-- SERVICES -->
